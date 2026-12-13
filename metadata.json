@@ -1,0 +1,6 @@
+{
+  "name": "จังหวะเชือก — นับกระโดดเชือก จับเวลา และสถิติ",
+  "description": "เว็บแอปพลิเคชันนับจำนวนกระโดดเชือกพร้อมจับเวลา โหมด HIIT และแดชบอร์ดสถิติการออกกำลังกาย",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
